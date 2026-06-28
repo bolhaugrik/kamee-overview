@@ -143,3 +143,5 @@ and these relevances flashing awake and fading back.)
 ---
 
 *Open, non-commercial research — not a product. Feedback and critique very welcome.*
+<img width="560" height="360" alt="kamee-car" src="https://github.com/user-attachments/assets/2175cfb8-1889-487a-b8c6-01455aeffbd3" />
+
