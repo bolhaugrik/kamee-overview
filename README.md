@@ -1,3 +1,4 @@
+<img width="1115" height="637" alt="image" src="https://github.com/user-attachments/assets/72016931-aecd-4888-bef7-36aaa165661e" />
 # kamee-overview
 # kamee — a relevance engine
 
